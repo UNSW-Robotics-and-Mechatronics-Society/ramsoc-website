@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   manifest: "/site.webmanifest",
-  title: "Home | RAMSoc UNSW",
+  title: "RAMSoc UNSW | Robotics and Mechatronics Society",
   description:
     "UNSW Robotics and Mechatronics Society (RAMSoc) is a student-run engineering society that aims to provide Mechatronic Engineering opportunities and pathways between mechatronic students and the professional community.",
   openGraph: {
-    title: "Home | RAMSoc UNSW",
+    title: "RAMSoc UNSW | Robotics and Mechatronics Society",
     description:
       "UNSW Robotics and Mechatronics Society - Connecting mechatronic students with opportunities and the professional community.",
     url: SITE_URL,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Home | RAMSoc UNSW",
+    title: "RAMSoc UNSW | Robotics and Mechatronics Society",
     description:
       "UNSW Robotics and Mechatronics Society - Connecting mechatronic students with opportunities and the professional community.",
   },

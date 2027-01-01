@@ -20,9 +20,9 @@ import {
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Events", href: "/events" },
-  { label: "Careers", href: "/careers" },
   { label: "Team", href: "/team" },
   { label: "Sponsors", href: "/sponsors" },
+  { label: "Careers", href: "/careers" },
 ];
 
 const resourceLinks = [

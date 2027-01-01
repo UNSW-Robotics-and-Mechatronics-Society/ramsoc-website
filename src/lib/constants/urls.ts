@@ -1,5 +1,5 @@
 // Site Metadata
-export const SITE_URL = "https://ramsocunsw.org";
+export const SITE_URL = "https://www.ramsocunsw.org";
 export const SITE_OG_IMAGE = "/og.svg";
 
 // Social Media

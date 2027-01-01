@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Sponsor Us | RAMSoc UNSW",
   description:
     "Partner with RAMSoc to connect with 1,800+ robotics and mechatronics students at UNSW. Explore our sponsorship packages and become part of the largest robotics society in NSW.",
+  alternates: { canonical: `${SITE_URL}/sponsors` },
   openGraph: {
     title: "Sponsor Us | RAMSoc UNSW",
     description:

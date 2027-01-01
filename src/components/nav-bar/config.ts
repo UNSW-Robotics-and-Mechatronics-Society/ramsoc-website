@@ -16,11 +16,6 @@ export const NAV_LINKS: NavLink[] = [
     ariaLabel: "Go to events page",
   },
   {
-    label: "Careers",
-    href: "/careers",
-    ariaLabel: "Go to careers page",
-  },
-  {
     label: "Team",
     href: "/team",
     ariaLabel: "Go to team page",
@@ -29,6 +24,11 @@ export const NAV_LINKS: NavLink[] = [
     label: "Sponsors",
     href: "/sponsors",
     ariaLabel: "Go to sponsors page",
+  },
+  {
+    label: "Careers",
+    href: "/careers",
+    ariaLabel: "Go to careers page",
   },
   {
     label: "Rambo",

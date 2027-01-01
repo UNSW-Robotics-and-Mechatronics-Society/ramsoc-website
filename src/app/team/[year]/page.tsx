@@ -14,6 +14,7 @@ export async function generateMetadata(
   return {
     title: `${year} Team | RAMSoc UNSW`,
     description: `Meet the ${year} RAMSoc UNSW team - our executives, directors, and subcommittee members driving innovation in robotics and mechatronics.`,
+    alternates: { canonical: `${SITE_URL}/team/${year}` },
     openGraph: {
       title: `${year} Team | RAMSoc UNSW`,
       description: `Meet the ${year} RAMSoc UNSW team - executives, directors, and subcommittee members.`,
