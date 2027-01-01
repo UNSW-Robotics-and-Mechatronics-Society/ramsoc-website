@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Events | RAMSoc UNSW",
   description:
     "Explore upcoming and past events hosted by RAMSoc UNSW. Join us for workshops, competitions, networking events, and more in robotics and mechatronics.",
+  alternates: { canonical: `${SITE_URL}/events` },
   openGraph: {
     title: "Events | RAMSoc UNSW",
     description:

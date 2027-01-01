@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Careers | RAMSoc UNSW",
   description:
     "Discover career opportunities in robotics and mechatronics. Browse internships, graduate positions, and job openings curated by RAMSoc UNSW.",
+  alternates: { canonical: `${SITE_URL}/careers` },
   openGraph: {
     title: "Careers | RAMSoc UNSW",
     description:
